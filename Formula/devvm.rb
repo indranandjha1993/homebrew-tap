@@ -1,5 +1,5 @@
 class Devvm < Formula
-  desc "Developer VM manager — 6 languages, 3 databases, Grafana observability, app hosting"
+  desc "Developer VM for OrbStack: 6 languages, databases, Grafana stack, app hosting"
   homepage "https://github.com/indranandjha1993/devvm"
   url "https://github.com/indranandjha1993/devvm/archive/refs/tags/v2.3.1.tar.gz"
   sha256 "03d8e45beaed363c8df9732100822b7dbe397f484da303572a3d81a46419f37c"

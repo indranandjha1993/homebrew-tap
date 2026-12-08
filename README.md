@@ -15,7 +15,7 @@ xattr -dr com.apple.quarantine /Applications/LinkRouter.app  # release is ad-hoc
 
 | Formula | Description |
 |---------|-------------|
-| `devvm` | Developer VM manager — 6 languages, 3 databases, Grafana observability, app hosting |
+| `devvm` | [devvm](https://github.com/indranandjha1993/devvm) — developer VM manager for OrbStack: 6 languages, MySQL/PostgreSQL/Redis/MinIO, Grafana observability, app hosting. After `brew upgrade devvm`, run `devvm upgrade` to sync the VM. |
 
 ## Casks
 
